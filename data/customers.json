@@ -1,0 +1,1506 @@
+{
+  "title": "Tangerang Customer Directory",
+  "area": "Tangerang",
+  "source": {
+    "name": "Kontak Customer Bernard di Tangerang.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1huFiWJ818_QXk_dgRK6X0pFa8jDPeiGq/edit",
+    "sheet": "Sheet1",
+    "importedOn": "2026-12-03",
+    "notice": "Source records and Maps locations need confirmation.",
+    "notes": [
+      "The unlabelled first section is treated as Customers; account status is not stated.",
+      "Potential customers and competitors retain their source categories.",
+      "Addresses in Jakarta and Serang are retained as listed.",
+      "No products or prices were supplied.",
+      "Maps links are researched matches or address searches. All are marked Unconfirmed."
+    ]
+  },
+  "customers": [
+    {
+      "id": "adyaboga-pranata-industries",
+      "name": "Adyaboga Pranata Industries",
+      "originalName": "Adyaboga Pranata Industries",
+      "category": "customer",
+      "sourceRow": 2,
+      "sourceAddress": "Jl. Merdeka Kp. Cilongok No.72, Sukamantri, Kec. Ps. Kemis, Kabupaten Tangerang, Banten 15560",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Merdeka Kp. Cilongok No.72, Sukamantri, Kec. Ps. Kemis, Kabupaten Tangerang, Banten 15560",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Adyaboga+Pranata+Industries%2C+Jl.+Merdeka+Kp.+Cilongok+No.72%2C+Sukamantri%2C+Kec.+Ps.+Kemis%2C+Kabupaten+Tangerang%2C+Banten+15560",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Susi",
+              "role": "Purchasing",
+              "phone": "+62 821-6270-1566"
+            },
+            {
+              "name": "Pak Wielun",
+              "role": "Owner",
+              "phone": "+62 815-9921-218"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://adyaboga.co.id/contactus",
+              "title": "Adyaboga — official contact and factory addresses"
+            }
+          ],
+          "researchNotes": "Listed address is the Tangerang factory; the company lists a separate Jakarta head office."
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "aneka-sarivita",
+      "name": "Aneka Sarivita",
+      "originalName": "Aneka Sarivita, PT.",
+      "category": "customer",
+      "sourceRow": 3,
+      "sourceAddress": "Jl. Raya Serang KM 24.5 No.105, Sentul, Kec. Balaraja, Kabupaten Tangerang, Banten 15610",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Serang KM 24.5 No.105, Sentul, Kec. Balaraja, Kabupaten Tangerang, Banten 15610",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aneka+Sarivita%2C+PT.%2C+Jl.+Raya+Serang+KM+24.5+No.105%2C+Sentul%2C+Kec.+Balaraja%2C+Kabupaten+Tangerang%2C+Banten+15610",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Feby",
+              "role": "Purchasing",
+              "phone": "+62 896-2239-9414"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://proteina.co.id/Home/contactus",
+              "title": "Proteina / Aneka Sarivita — official contact"
+            },
+            {
+              "url": "https://sini.id/perusahaan/aneka-sarivita-8nhzpc",
+              "title": "Aneka Sarivita — Balaraja business listing"
+            }
+          ],
+          "researchNotes": "Listed address is the Balaraja site; the company lists a separate Jakarta head office."
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "anugrah-citra-boga",
+      "name": "Anugrah Citra Boga",
+      "originalName": "ANUGRAH CITRA BOGA, PT",
+      "category": "customer",
+      "sourceRow": 4,
+      "sourceAddress": "Jalan industri bojong larang no 7, RT.001/RW.004, Karawaci, Kec. Karawaci, Kota Tangerang, Banten 15115",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jalan industri bojong larang no 7, RT.001/RW.004, Karawaci, Kec. Karawaci, Kota Tangerang, Banten 15115",
+          "mapsUrl": "https://g.page/basokarawaci",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Irvin",
+              "role": "Owner",
+              "phone": "+62 816-722-383"
+            },
+            {
+              "name": "Bu Niken",
+              "role": "Purchasing",
+              "phone": "+62 812-8559-312"
+            },
+            {
+              "name": "Bu Naya",
+              "role": "R&D",
+              "phone": "+62 857-1921-3621"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.baksokarawaci.com/tentang",
+              "title": "Baso Karawaci / Anugrah Citra Boga — official company page"
+            },
+            {
+              "url": "https://www.semuabis.com/pt-anugrah-citra-boga-021-5520452",
+              "title": "Anugrah Citra Boga — address and Google Maps listing"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "benfood-dinamika-sentosa",
+      "name": "Benfood Dinamika Sentosa",
+      "originalName": "PT Benfood Dinamika Sentosa",
+      "category": "potential",
+      "sourceRow": 41,
+      "sourceAddress": "Alfa Tower, Jl. Jalur Sutera Bar. No.Kav. 7-9 Lantai Mezzanine, RT.003/RW.006, Panunggangan Tim., Kec. Pinang, Kota Tangerang, Banten 15143",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Alfa Tower, Jl. Jalur Sutera Bar. No.Kav. 7-9 Lantai Mezzanine, RT.003/RW.006, Panunggangan Tim., Kec. Pinang, Kota Tangerang, Banten 15143",
+          "mapsUrl": "https://www.google.com/maps?cid=8091228518924227663",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Ernisa",
+              "role": "R&D",
+              "phone": "+62 851-5505-5491"
+            },
+            {
+              "name": "Pak Akhsan",
+              "role": "R&D",
+              "phone": "+62 851-5646-2937"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.benfood.co.id/",
+              "title": "Benfood Dinamika Sentosa official address and embedded Alfa Tower map"
+            }
+          ],
+          "researchNotes": "The source says mezzanine; the company website lists the 18th floor. The map opens Alfa Tower."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Source: mezzanine. Company website: 18th floor. Confirm floor."
+      ]
+    },
+    {
+      "id": "benfood-ekamakmur-nusajaya",
+      "name": "Benfood Ekamakmur Nusajaya",
+      "originalName": "PT Benfood Ekamakmur Nusajaya",
+      "category": "potential",
+      "sourceRow": 32,
+      "sourceAddress": "Alfa Tower, Jl. Jalur Sutera Bar. No.Kav. 7-9 Lantai Mezzanine, RT.003/RW.006, Panunggangan Tim., Kec. Pinang, Kota Tangerang, Banten 15143",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Alfa Tower, Jl. Jalur Sutera Bar. No.Kav. 7-9 Lantai Mezzanine, RT.003/RW.006, Panunggangan Tim., Kec. Pinang, Kota Tangerang, Banten 15143",
+          "mapsUrl": "https://www.google.com/maps?cid=8091228518924227663",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Febe",
+              "role": "R&D",
+              "phone": "+62 817-9868-064"
+            },
+            {
+              "name": "Bu Lasiah",
+              "role": "R&D",
+              "phone": "+62 822-8769-0453"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.benfood.co.id/",
+              "title": "Benfood official website links to Alfa Tower"
+            },
+            {
+              "url": "https://www.dgip.go.id/uploads/berita_resmi/file/68a2ca9da53d16118d4e0ee3ca4d417d.pdf",
+              "title": "DGIP trademark filing for Benfood Ekamakmur Nusajaya"
+            }
+          ],
+          "researchNotes": "The source says mezzanine; a company trademark filing lists the 29th floor. The map opens Alfa Tower."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Source: mezzanine. Company filing: 29th floor. Confirm floor."
+      ]
+    },
+    {
+      "id": "berdikari-cipta-rasa",
+      "name": "Berdikari Cipta Rasa",
+      "originalName": "PT Berdikari Cipta Rasa",
+      "category": "potential",
+      "sourceRow": 28,
+      "sourceAddress": "Jl. Iskandar Muda No.1, RT.01/RW.001, Kedaung Baru, Kec. Neglasari, Kota Tangerang, Banten 15129",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Iskandar Muda No.1, RT.01/RW.001, Kedaung Baru, Kec. Neglasari, Kota Tangerang, Banten 15129",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Berdikari+Cipta+Rasa+Jl.+Iskandar+Muda+No.1%2C+RT.01%2FRW.001%2C+Kedaung+Baru%2C+Kec.+Neglasari%2C+Kota+Tangerang%2C+Banten+15129",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Eben",
+              "role": "Owner",
+              "phone": "+62 821-2425-5685"
+            },
+            {
+              "name": "Bu Yanti",
+              "role": "PPIC",
+              "phone": "+62 812-9801-1189"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.berdikariciptarasa.com/",
+              "title": "Berdikari Cipta Rasa official website"
+            },
+            {
+              "url": "https://www.semuabis.com/pt-berdikari-cipta-rasa-021-55722356",
+              "title": "Berdikari Cipta Rasa address listing"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "bionic-natura",
+      "name": "Bionic Natura",
+      "originalName": "PT Bionic Natura",
+      "category": "potential",
+      "sourceRow": 33,
+      "sourceAddress": "Jl. Gatot Subroto No.8, RT.001/RW.005, Jatake, Kec. Jatiuwung, Kota Tangerang, Banten 15810",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Gatot Subroto No.8, RT.001/RW.005, Jatake, Kec. Jatiuwung, Kota Tangerang, Banten 15810",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Bionic+Natura+Jl.+Gatot+Subroto+No.8%2C+RT.001%2FRW.005%2C+Jatake%2C+Kec.+Jatiuwung%2C+Kota+Tangerang%2C+Banten+15810",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Heriman",
+              "role": "Purchasing",
+              "phone": "+62 822-8258-5867"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.bionicfarm.com/contact-us/",
+              "title": "Bionic Natura official contact page"
+            }
+          ],
+          "researchNotes": "The company lists Gatot Subroto Km.8, Kadu Jaya; the source says No.8, Jatake."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Source: No. 8, Jatake. Company website: Km. 8, Kadu Jaya."
+      ]
+    },
+    {
+      "id": "cipta-harum-aroma",
+      "name": "Cipta Harum Aroma",
+      "originalName": "Cipta Harum Aroma, PT.",
+      "category": "customer",
+      "sourceRow": 5,
+      "sourceAddress": "Kawasan Industri Blessindo G7, Bojongkamal, Legok, Tangerang Regency, Banten 15820",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Kawasan Industri Blessindo G7, Bojongkamal, Legok, Tangerang Regency, Banten 15820",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cipta+Harum+Aroma%2C+PT.%2C+Kawasan+Industri+Blessindo+G7%2C+Bojongkamal%2C+Legok%2C+Tangerang+Regency%2C+Banten+15820",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Sila",
+              "role": "Purchasing",
+              "phone": "+62 812-9332-4134"
+            },
+            {
+              "name": "Pak Dani",
+              "role": "R&D",
+              "phone": "+62 852-8792-2292"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.ciptaharumaroma.com/",
+              "title": "Cipta Harum Aroma — official website"
+            },
+            {
+              "url": "https://www.aromafoodinvesta.com/kontak",
+              "title": "Aroma Food Investa — Cipta Harum Aroma factory address"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "cipta-rasa-food",
+      "name": "Cipta Rasa Food",
+      "originalName": "PT Cipta Rasa Food",
+      "category": "customer",
+      "sourceRow": 17,
+      "sourceAddress": "Jl. Raya Salembaran 99 Pergudangan 99 Blok H No 9, Cengklong, Kec. Kosambi, Kabupaten Tangerang, Banten 15213",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Salembaran 99 Pergudangan 99 Blok H No 9, Cengklong, Kec. Kosambi, Kabupaten Tangerang, Banten 15213",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Cipta+Rasa+Food%2C+Jl.+Raya+Salembaran+99+Pergudangan+99+Blok+H+No+9%2C+Cengklong%2C+Kec.+Kosambi%2C+Kabupaten+Tangerang%2C+Banten+15213",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Hendra",
+              "role": "Purchasing",
+              "phone": "+62 819-0328-8882"
+            },
+            {
+              "name": "Pak Ahua",
+              "role": "Owner",
+              "phone": "+62 816-282-828"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://ciptarasafood.com/id",
+              "title": "Cipta Rasa Food — official marketing office and factory address"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "dolphin-food-beverages-industry",
+      "name": "Dolphin Food & Beverages Industry",
+      "originalName": "Dolphin Food & Beverages Industry",
+      "category": "customer",
+      "sourceRow": 6,
+      "sourceAddress": "Blok AE, Jl. Raya Industri XIII No.4, RW.7, Bunder, Kec. Cikupa, Kabupaten Tangerang, Banten 15710",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Blok AE, Jl. Raya Industri XIII No.4, RW.7, Bunder, Kec. Cikupa, Kabupaten Tangerang, Banten 15710",
+          "mapsUrl": "https://www.google.com/maps/?cid=9768062676271223381",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Icha",
+              "role": "Purchasing",
+              "phone": "+62 813-1001-2482"
+            },
+            {
+              "name": "Bu Selviana",
+              "role": "Purchasing Manager",
+              "phone": "+62 816-1173-728"
+            },
+            {
+              "name": "Bu Desy",
+              "role": "Plant Manager",
+              "phone": "+62 813-1039-9429"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.dolphin.co.id/contact",
+              "title": "Dolphin — official contact page and embedded Maps place"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "eramas-agri-internasional",
+      "name": "Eramas Agri Internasional",
+      "originalName": "PT Eramas Agri Internasional",
+      "category": "potential",
+      "sourceRow": 26,
+      "sourceAddress": "Paku Jaya, Kec. Serpong Utara, Kota Tangerang Selatan, Banten 15324",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Paku Jaya, Kec. Serpong Utara, Kota Tangerang Selatan, Banten 15324",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Eramas+Agri+Internasional+Paku+Jaya%2C+Kec.+Serpong+Utara%2C+Kota+Tangerang+Selatan%2C+Banten+15324",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Vania",
+              "role": "R&D",
+              "phone": "+62 819-9703-1998"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.eramasagri.com/",
+              "title": "Eramas Agri Internasional official website"
+            }
+          ],
+          "researchNotes": "The source gives an area only; street and building number are missing."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Area only; street and building number not supplied."
+      ]
+    },
+    {
+      "id": "formosa-ingredient-factory",
+      "name": "Formosa Ingredient Factory",
+      "originalName": "PT Formosa Ingredient Factory",
+      "category": "potential",
+      "sourceRow": 29,
+      "sourceAddress": "Jl. Komp. Multi Guna No.V Blok D nomor 5, Pakualam, Serpong Utara, South Tangerang City, Banten 15320",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Komp. Multi Guna No.V Blok D nomor 5, Pakualam, Serpong Utara, South Tangerang City, Banten 15320",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Formosa+Ingredient+Factory+Jl.+Komp.+Multi+Guna+No.V+Blok+D+nomor+5%2C+Pakualam%2C+Serpong+Utara%2C+South+Tangerang+City%2C+Banten+15320",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Nadia",
+              "role": "R&D",
+              "phone": "+62 857-1880-1264"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://formosaindonesia.com/wp-content/uploads/2026/08/LK-BOBA-Jun-2026.pdf",
+              "title": "Formosa Ingredient Factory financial statements, June 2026"
+            }
+          ],
+          "researchNotes": "The company lists its head office in Berlian 88, Karawaci. The source lists Multiguna, Serpong; that office is unconfirmed."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Company lists a different head office; source Multiguna address retained."
+      ]
+    },
+    {
+      "id": "gandum-mas-kencana",
+      "name": "Gandum Mas Kencana",
+      "originalName": "Gandum Mas Kencana, PT.",
+      "category": "customer",
+      "sourceRow": 7,
+      "sourceAddress": "Jl. Moh. Toha No.Km.3, RT.002/RW.08, Margasari, Kec. Karawaci, Kota Tangerang, Banten 15113",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Moh. Toha No.Km.3, RT.002/RW.08, Margasari, Kec. Karawaci, Kota Tangerang, Banten 15113",
+          "mapsUrl": "https://www.google.com/maps/?cid=10886839878894533702",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Sintha",
+              "role": "Business Development",
+              "phone": "+62 812-1280-0480"
+            },
+            {
+              "name": "Bu Lili",
+              "role": "Purchasing",
+              "phone": "+62 816-1134-372"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.gandummas.co.id/id/contact",
+              "title": "Gandum Mas Kencana — official contact page and embedded Maps place"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "graha-dwimitra-mandiri",
+      "name": "Graha Dwimitra Mandiri",
+      "originalName": "PT Graha Dwimitra Mandiri",
+      "category": "competitor",
+      "sourceRow": 44,
+      "sourceAddress": "Pergudangan Sunrise Block A 52. Jalan Sunrise Raya , Gelam Jaya, Kec. Ps. Kemis, Kabupaten Tangerang, Banten 15560",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Pergudangan Sunrise Block A 52. Jalan Sunrise Raya , Gelam Jaya, Kec. Ps. Kemis, Kabupaten Tangerang, Banten 15560",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Graha+Dwimitra+Mandiri+Pergudangan+Sunrise+Block+A+52.+Jalan+Sunrise+Raya+%2C+Gelam+Jaya%2C+Kec.+Ps.+Kemis%2C+Kabupaten+Tangerang%2C+Banten+15560",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Lis",
+              "role": "Purchasing",
+              "phone": "+62 812-9871-5589"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://teguhgdm83.en.ec21.com/company_info.html",
+              "title": "Graha Dwimitra Mandiri company trade profile"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "gumindo-bogamanis",
+      "name": "Gumindo Bogamanis",
+      "originalName": "Gumindo Bogamanis, PT",
+      "category": "customer",
+      "sourceRow": 8,
+      "sourceAddress": "Karawaci Office Park, Blok Excelis No. 25-28, RT.001/RW.009, Panunggangan Bar., Kec. Cibodas, Kota Tangerang, Banten 15138",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Karawaci Office Park, Blok Excelis No. 25-28, RT.001/RW.009, Panunggangan Bar., Kec. Cibodas, Kota Tangerang, Banten 15138",
+          "mapsUrl": "https://www.google.com/maps/?cid=3518741386643341410",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Fallen",
+              "role": "Business Development",
+              "phone": "+62 878-1519-8003"
+            },
+            {
+              "name": "Bu Yuri",
+              "role": "Purchasing",
+              "phone": "+62 857-1109-7080"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://gumindo.com/contactus",
+              "title": "Gumindo Bogamanis — official Karawaci office contact and embedded Maps place"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "holyland-food-indonesia",
+      "name": "Holyland Food Indonesia",
+      "originalName": "PT Holyland Food Indonesia",
+      "category": "potential",
+      "sourceRow": 31,
+      "sourceAddress": "Jl. Industri Raya III No.Af/88, Sukadamai, Kec. Cikupa, Kabupaten Tangerang, Banten 15710",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Industri Raya III No.Af/88, Sukadamai, Kec. Cikupa, Kabupaten Tangerang, Banten 15710",
+          "mapsUrl": "https://www.google.com/maps?cid=10249194368522646639",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Feng Tao",
+              "role": "R&D",
+              "phone": "+62 815-8504-5524"
+            },
+            {
+              "name": "Pak Eri",
+              "role": "Purchasing",
+              "phone": "+62 817-7046-7270"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.holyland.id/",
+              "title": "Holyland official contact address and Maps link"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "indomas-jaya",
+      "name": "Indomas Jaya",
+      "originalName": "PT Indomas Jaya",
+      "category": "customer",
+      "sourceRow": 18,
+      "sourceAddress": "jl. Komp. Pergudangan Nusa Indah B No.28 , Jurumudi, Kec. Benda, Kota Tangerang, Banten 15124",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "jl. Komp. Pergudangan Nusa Indah B No.28 , Jurumudi, Kec. Benda, Kota Tangerang, Banten 15124",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Indomas+Jaya%2C+jl.+Komp.+Pergudangan+Nusa+Indah+B+No.28+%2C+Jurumudi%2C+Kec.+Benda%2C+Kota+Tangerang%2C%C2%A0Banten%C2%A015124",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Rival",
+              "role": "Purchasing",
+              "phone": "+62 851-2478-6867"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "inovasi-pangan-nusantara",
+      "name": "Inovasi Pangan Nusantara",
+      "originalName": "Inovasi Pangan Nusantara, PT.",
+      "category": "customer",
+      "sourceRow": 9,
+      "sourceAddress": "Gerbang Hijau, Jalan Kavling DPR Griya Pinang Asri No.219 Blok B.218, RT.003/RW.008, Neroktog, Kec. Pinang, Kota Tangerang, Banten 15145",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Gerbang Hijau, Jalan Kavling DPR Griya Pinang Asri No.219 Blok B.218, RT.003/RW.008, Neroktog, Kec. Pinang, Kota Tangerang, Banten 15145",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inovasi+Pangan+Nusantara%2C+PT.%2C+Gerbang+Hijau%2C+Jalan+Kavling+DPR+Griya+Pinang+Asri+No.219+Blok+B.218%2C+RT.003%2FRW.008%2C+Neroktog%2C+Kec.+Pinang%2C+Kota+Tangerang%2C+Banten+15145",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Anisa",
+              "role": "Purchasing",
+              "phone": "+62 821-2270-9425"
+            },
+            {
+              "name": "Bu Yuyun",
+              "role": "Purchasing",
+              "phone": "+62 813-1871-204"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.barefood.co.id/contact-1",
+              "title": "Barefood / Inovasi Pangan Nusantara — official contact"
+            }
+          ],
+          "researchNotes": "Company contact page lists Green Lake City, while the spreadsheet lists Neroktog. Confirm the intended site."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Address lists both No. 219 and Block B.218. Company website lists a different site."
+      ]
+    },
+    {
+      "id": "inpovita-dharma-industri",
+      "name": "Inpovita Dharma Industri",
+      "originalName": "PT Inpovita Dharma Industri",
+      "category": "potential",
+      "sourceRow": 30,
+      "sourceAddress": "Jl. Darulmutaqin 1 No.2, RT.003/RW.005, Karang Anyar, Kec. Neglasari, Kota Tangerang, Banten 15121",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Darulmutaqin 1 No.2, RT.003/RW.005, Karang Anyar, Kec. Neglasari, Kota Tangerang, Banten 15121",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Inpovita+Dharma+Industri+Jl.+Darulmutaqin+1+No.2%2C+RT.003%2FRW.005%2C+Karang+Anyar%2C+Kec.+Neglasari%2C+Kota+Tangerang%2C+Banten+15121",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Maisarah",
+              "role": "R&D",
+              "phone": "+62 852-1390-8726"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://glints.com/id/companies/pt-inpovita-dharma-industri/3ee061b3-24b7-47a9-a6e9-fb23f0abed33",
+              "title": "Inpovita Dharma Industri company profile"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "inti-megah-indonesia",
+      "name": "Inti Megah Indonesia",
+      "originalName": "Inti Megah Indonesia, CV.",
+      "category": "customer",
+      "sourceRow": 10,
+      "sourceAddress": "Jl. Raya Taman Golf Blok EG3 No. 15A, Modernland, Poris Plawad Indah, Cipondoh, Tangerang-15141",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Taman Golf Blok EG3 No. 15A, Modernland, Poris Plawad Indah, Cipondoh, Tangerang-15141",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Inti+Megah+Indonesia%2C+CV.%2C+Jl.+Raya+Taman+Golf+Blok+EG3+No.+15A%2C+Modernland%2C+Poris+Plawad+Indah%2C+Cipondoh%2C+Tangerang-15141",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Esti",
+              "role": "Purchasing",
+              "phone": "+62 811-8110-697"
+            },
+            {
+              "name": "Pak Lisusanto",
+              "role": "Owner",
+              "phone": "+62 812-8548-100"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "jaya-swarasa-agung",
+      "name": "Jaya Swarasa Agung",
+      "originalName": "Jaya Swarasa Agung,PT",
+      "category": "customer",
+      "sourceRow": 11,
+      "sourceAddress": "Kb. Klp., Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Kb. Klp., Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaya+Swarasa+Agung%2CPT%2C+Kb.+Klp.%2C+Kota+Jakarta+Pusat%2C+Daerah+Khusus+Ibukota+Jakarta",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Yohan",
+              "role": "R&D",
+              "phone": "+62 815-1183-2383"
+            },
+            {
+              "name": "Bu Julia",
+              "role": "Purchasing",
+              "phone": "+62 812-8925-0857"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.taysbakers.com/wp-content/uploads/2024/04/TAYS_AR-dan-Sustainability-2023.pdf",
+              "title": "Tays Bakers / Jaya Swarasa Agung — annual report"
+            }
+          ],
+          "researchNotes": "Source gives only Kebon Kelapa, Central Jakarta, outside Tangerang. Street and building number are missing."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Jakarta Pusat address; street and building number not supplied."
+      ]
+    },
+    {
+      "id": "kadu-manis-utama",
+      "name": "Kadu Manis Utama",
+      "originalName": "Kadu Manis Utama, PT.",
+      "category": "customer",
+      "sourceRow": 12,
+      "sourceAddress": "Jl. Raya Serang No.Km No.9, Kadu Jaya, Kec. Curug, Kabupaten Tangerang, Banten 15810",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Serang No.Km No.9, Kadu Jaya, Kec. Curug, Kabupaten Tangerang, Banten 15810",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kadu+Manis+Utama%2C+PT.%2C+Jl.+Raya+Serang+No.Km+No.9%2C+Kadu+Jaya%2C+Kec.+Curug%2C+Kabupaten+Tangerang%2C+Banten+15810",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Titik",
+              "role": "Purchasing",
+              "phone": "+62 812-9434-5155"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://companieshouse.id/kadu-manis-utama",
+              "title": "Kadu Manis Utama — registered address listing"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Address unclear: KM 9 or No. 9."
+      ]
+    },
+    {
+      "id": "kencana-mas-mulia",
+      "name": "Kencana Mas Mulia",
+      "originalName": "Kencana Mas Mulia",
+      "category": "customer",
+      "sourceRow": 13,
+      "sourceAddress": "Jl. Perancis, Dadap, Kec. Kosambi, Kabupaten Tangerang, Banten 15211",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Perancis, Dadap, Kec. Kosambi, Kabupaten Tangerang, Banten 15211",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kencana+Mas+Mulia%2C+Jl.+Perancis%2C+Dadap%2C+Kec.+Kosambi%2C+Kabupaten+Tangerang%2C+Banten+15211",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Nivi",
+              "role": "R&D",
+              "phone": "+62 819-2821-4817"
+            },
+            {
+              "name": "Bu Yuli",
+              "role": "Purchasing",
+              "phone": "+62 818-118-165"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.semuabis.com/kencana-mas-mulia-021-5503269",
+              "title": "Kencana Mas Mulia — Dadap business listing"
+            }
+          ],
+          "researchNotes": "Source address has no building number; Maps opens a company and street search."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Street listed without a building number."
+      ]
+    },
+    {
+      "id": "kreasi-pangan-global",
+      "name": "Kreasi Pangan Global",
+      "originalName": "PT Kreasi Pangan Global",
+      "category": "potential",
+      "sourceRow": 39,
+      "sourceAddress": " Ruko Crown, Jl. Green Lake City Boulevard J 27, RT.004/RW.008, Petir, Kec. Cipondoh, Kota Tangerang, Banten 15147",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Ruko Crown, Jl. Green Lake City Boulevard J 27, RT.004/RW.008, Petir, Kec. Cipondoh, Kota Tangerang, Banten 15147",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Kreasi+Pangan+Global+Ruko+Crown%2C+Jl.+Green+Lake+City+Boulevard+J+27%2C+RT.004%2FRW.008%2C+Petir%2C+Kec.+Cipondoh%2C+Kota+Tangerang%2C+Banten+15147",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Putri",
+              "role": "R&D",
+              "phone": "+62 821-7998-4277"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.emis.com/php/company-profile/ID/Cv_Kreasi_Pangan_Global_en_21690040.html",
+              "title": "Kreasi Pangan Global business address listing"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "krisma-abadi-perkasa",
+      "name": "Krisma Abadi Perkasa",
+      "originalName": "PT Krisma Abadi Perkasa",
+      "category": "potential",
+      "sourceRow": 35,
+      "sourceAddress": "Jl Raya Salembaran, Pergudangan Royal Kosambi, Blok DD 3 & DD 4, Cengklong, Kec. Kosambi, Kabupaten Tangerang, Banten 15213",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl Raya Salembaran, Pergudangan Royal Kosambi, Blok DD 3 & DD 4, Cengklong, Kec. Kosambi, Kabupaten Tangerang, Banten 15213",
+          "mapsUrl": "https://www.google.com/maps?cid=4272002760649846087",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Asma",
+              "role": "Purchasing",
+              "phone": "+62 857-9812-4557"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://krismafood.com/index.php?route=information/contact",
+              "title": "Krisma Food official contact page and embedded map"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "macroprima-panganutama",
+      "name": "Macroprima Panganutama",
+      "originalName": "Macroprima Panganutama, PT",
+      "category": "customer",
+      "sourceRow": 14,
+      "sourceAddress": "Jl. Batu Mulia No.2, RT.1/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Batu Mulia No.2, RT.1/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
+          "mapsUrl": "https://maps.app.goo.gl/ydEidtUeaJGmXUX7A",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Delicia",
+              "role": "Purchasing",
+              "phone": "+62 812-9675-8570"
+            },
+            {
+              "name": "Bu Elgi",
+              "role": "R&D",
+              "phone": "+62 813-1482-4762"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://cimory.com/contact-us.php",
+              "title": "Cimory — official Cimory Tower address and Maps link"
+            },
+            {
+              "url": "https://cimory.com/sub-company.php",
+              "title": "Cimory — Macroprima Panganutama group company"
+            }
+          ],
+          "researchNotes": "Listed address matches Cimory Tower in West Jakarta, outside Tangerang. Confirm this is the intended Macroprima office."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Address matches Cimory Tower, Jakarta Barat. Company office unconfirmed."
+      ]
+    },
+    {
+      "id": "malindo-mandiri-sukses",
+      "name": "Malindo Mandiri Sukses",
+      "originalName": "CV Malindo Mandiri Sukses",
+      "category": "potential",
+      "sourceRow": 37,
+      "sourceAddress": "Electra Utama, Jl. Keamanan No.167-161, RT.004/RW.002, Kb. Besar, Kec. Batuceper, Kota Tangerang, Banten 15122",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Electra Utama, Jl. Keamanan No.167-161, RT.004/RW.002, Kb. Besar, Kec. Batuceper, Kota Tangerang, Banten 15122",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CV+Malindo+Mandiri+Sukses+Electra+Utama%2C+Jl.+Keamanan+No.167-161%2C+RT.004%2FRW.002%2C+Kb.+Besar%2C+Kec.+Batuceper%2C+Kota+Tangerang%2C+Banten+15122",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Lim Boxeng",
+              "role": "Owner",
+              "phone": "+62 811-193-063"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://sini.id/en/company/cv-malindo-mandiri-sukses-ccybq0",
+              "title": "Malindo Mandiri Sukses business address listing"
+            }
+          ],
+          "researchNotes": "The source address names Electra Utama; its connection to Malindo is unclear."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Address includes “Electra Utama”; company match unconfirmed."
+      ]
+    },
+    {
+      "id": "mc-delica-food-indonesia",
+      "name": "MC Delica Food Indonesia",
+      "originalName": "MC DELICA FOOD INDONESIA",
+      "category": "customer",
+      "sourceRow": 15,
+      "sourceAddress": "Jl. Modern Industri XXIV BG No. 9, Babakan, Kec. Bandung, Kabupaten Serang, Banten 42176",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Modern Industri XXIV BG No. 9, Babakan, Kec. Bandung, Kabupaten Serang, Banten 42176",
+          "mapsUrl": "https://www.google.com/maps?cid=17431428097929963632",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Niko",
+              "role": "Purchasing",
+              "phone": "+62 812-1681-0759"
+            },
+            {
+              "name": "Pak Duma",
+              "role": "R&D",
+              "phone": "+62 878-7203-2481"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://mcdeli.co.id/contact/",
+              "title": "MCdelica Food Indonesia — official address and Maps place"
+            }
+          ],
+          "researchNotes": "Listed site is in Serang, outside Tangerang."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Listed location is in Kabupaten Serang."
+      ]
+    },
+    {
+      "id": "mitra-bali-sukses",
+      "name": "Mitra Bali Sukses",
+      "originalName": "PT Mitra Bali Sukses",
+      "category": "potential",
+      "sourceRow": 34,
+      "sourceAddress": "Ruko Campton E/9\nSampora, Cisauk, Tangerang Regency, Banten",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Ruko Campton E/9 Sampora, Cisauk, Tangerang Regency, Banten",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Mitra+Bali+Sukses+Ruko+Campton+E%2F9+Sampora%2C+Cisauk%2C+Tangerang+Regency%2C+Banten",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Martin",
+              "role": "R&D",
+              "phone": "+62 812-8608-2719"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.linkedin.com/company/pt-mitra-bali-sukses/?originalSubdomain=id",
+              "title": "Mitra Bali Sukses official company profile"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "pacific-food-indonesia",
+      "name": "Pacific Food Indonesia",
+      "originalName": "PT Pacific Food Indonesia",
+      "category": "potential",
+      "sourceRow": 36,
+      "sourceAddress": "Kawasan Industri Manis, Jalan Manis III/6, Jatake, RT.002/RW.004, Manis Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15136",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Kawasan Industri Manis, Jalan Manis III/6, Jatake, RT.002/RW.004, Manis Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15136",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Pacific+Food+Indonesia+Kawasan+Industri+Manis%2C+Jalan+Manis+III%2F6%2C+Jatake%2C+RT.002%2FRW.004%2C+Manis+Jaya%2C+Kec.+Jatiuwung%2C+Kota+Tangerang%2C+Banten+15136",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Susmiranti",
+              "role": "R&D",
+              "phone": "+62 815-8558-2220"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://smesta.umkm.go.id/ukm/pacific-food-indonesia-pt",
+              "title": "Government SME listing for Pacific Food Indonesia"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "pondan-pangan-makmur",
+      "name": "Pondan Pangan Makmur",
+      "originalName": "Pondan Pangan Makmur",
+      "category": "customer",
+      "sourceRow": 16,
+      "sourceAddress": "Jl. Industri VII No.12 Blok M, RT.001/RW.003, Pasir Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15135",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Industri VII No.12 Blok M, RT.001/RW.003, Pasir Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15135",
+          "mapsUrl": "https://g.page/pondan-pangan-makmur-indonesia",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Metalia",
+              "role": "Purchasing",
+              "phone": "+62 822-9717-5551"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://pondan.com/id/f-a-q/",
+              "title": "Pondan — official page lists both factory No.12 and contact No.10A"
+            },
+            {
+              "url": "https://www.semuabis.com/pondan-pangan-makmur-indonesia-021-59301581",
+              "title": "Pondan — No.12 address and Google Maps listing"
+            }
+          ],
+          "researchNotes": "Official website lists both No.12 and No.10A on Industri VII. Source No.12 retained; confirm the entrance."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Company website lists No. 12 and No. 10A; confirm the entrance."
+      ]
+    },
+    {
+      "id": "rd-imawan-purnama-pt-niaga-multi-pangan",
+      "name": "RD Imawan Purnama (PT. Niaga Multi Pangan)",
+      "originalName": "RD Imawan Purnama (PT. Niaga Multi Pangan)",
+      "category": "customer",
+      "sourceRow": 19,
+      "sourceAddress": "Jl. Pala I No.50 A, RT.002/RW.001, LKMD, Pd. Cabe Udik, Kec. Pamulang, Kota Tangerang Selatan, Banten 15418",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Pala I No.50 A, RT.002/RW.001, LKMD, Pd. Cabe Udik, Kec. Pamulang, Kota Tangerang Selatan, Banten 15418",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Niaga+Multi+Pangan%2C+Jl.+Pala+I+No.50+A%2C+RT.002%2FRW.001%2C+LKMD%2C+Pd.+Cabe+Udik%2C+Kec.+Pamulang%2C+Kota+Tangerang+Selatan%2C+Banten+15418",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Imawan",
+              "role": "Owner",
+              "phone": "+62 813-8393-8101"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://niagamultipangan.com/contact",
+              "title": "Niaga Multi Pangan — official head-office address"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Person and company names share one source entry; relationship unconfirmed."
+      ]
+    },
+    {
+      "id": "samudra-cipta-rasa",
+      "name": "Samudra Cipta Rasa",
+      "originalName": "PT Samudra Cipta Rasa",
+      "category": "competitor",
+      "sourceRow": 43,
+      "sourceAddress": "Jl. Raya Kosambi Tim. No.88, Dadap, Kec. Kosambi, Kabupaten Tangerang, Banten 15510",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Kosambi Tim. No.88, Dadap, Kec. Kosambi, Kabupaten Tangerang, Banten 15510",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Samudra+Cipta+Rasa+Jl.+Raya+Kosambi+Tim.+No.88%2C+Dadap%2C+Kec.+Kosambi%2C+Kabupaten+Tangerang%2C+Banten+15510",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Disti",
+              "role": "Purchasing",
+              "phone": "+62 851-1768-6350"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://samudraciptarasa.com/kontak-kami/",
+              "title": "Samudra Cipta Rasa official contact page"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "sekar-bumi-tbk",
+      "name": "Sekar Bumi Tbk",
+      "originalName": "Sekar Bumi,Tbk, PT.",
+      "category": "customer",
+      "sourceRow": 20,
+      "sourceAddress": "Kawasan Industri Jl. Milenium Raya No.1 Blok L1, Peusar, Panongan, Tangerang Regency, Banten 15710",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Kawasan Industri Jl. Milenium Raya No.1 Blok L1, Peusar, Panongan, Tangerang Regency, Banten 15710",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sekar+Bumi%2CTbk%2C+PT.%2C+Kawasan+Industri+Jl.+Milenium+Raya+No.1+Blok+L1%2C+Peusar%2C+Panongan%2C+Tangerang+Regency%2C+Banten+15710",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Vita",
+              "role": "Purchasing",
+              "phone": "+62 852-1065-0014"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://sekarbumi.com/wp-content/uploads/2023/03/Prospektus_PUT_II_PT_Sekar_Bumi_Tbk_-_latest1.pdf",
+              "title": "Sekar Bumi — official prospectus, Milenium industrial site"
+            },
+            {
+              "url": "https://glints.com/id/en/companies/pt-sekar-bumi-tbk/b2b59954-82e0-4ac6-afc7-b8150c4d045a",
+              "title": "Sekar Bumi — employer profile and Tangerang site address"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "selera-hast-indonesia",
+      "name": "Selera Hast Indonesia",
+      "originalName": "Selera Hast Indonesia, PT.",
+      "category": "customer",
+      "sourceRow": 21,
+      "sourceAddress": "Jln Simplicity A2 No.22, Sampora, Pagedangan, Tangerang Regency, Banten 15338",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jln Simplicity A2 No.22, Sampora, Pagedangan, Tangerang Regency, Banten 15338",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Selera+Hast+Indonesia%2C+PT.%2C+Jln+Simplicity+A2+No.22%2C+Sampora%2C+Pagedangan%2C+Tangerang+Regency%2C+Banten+15338",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Aurel",
+              "role": "Owner",
+              "phone": "+62 818-0777-7111"
+            },
+            {
+              "name": "Bu Clorind",
+              "role": "R&D",
+              "phone": "+62 812-1142-2342"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://glints.com/id/companies/hast/a0571e57-9db7-40f0-9557-01998d54966d",
+              "title": "Hast — employer profile and office address"
+            }
+          ],
+          "researchNotes": "Published office details differ from Simplicity A2 No.22. Source address retained; confirm the intended site."
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Published office details differ; source address retained."
+      ]
+    },
+    {
+      "id": "sumber-inti-pangan",
+      "name": "Sumber Inti Pangan",
+      "originalName": "Sumber Inti Sumber Inti Pangan, PT.",
+      "category": "customer",
+      "sourceRow": 22,
+      "sourceAddress": "Jl. Marsekal Suryadarma Jl. Bandara Mas No.10/19 Blk d, RT.003/RW.004, Selapajang Jaya, Kec. Neglasari, Kota Tangerang, Banten 15127",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Marsekal Suryadarma Jl. Bandara Mas No.10/19 Blk d, RT.003/RW.004, Selapajang Jaya, Kec. Neglasari, Kota Tangerang, Banten 15127",
+          "mapsUrl": "https://goo.gl/maps/ypkr3Y1GTcv",
+          "mapKind": "place",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Gania",
+              "role": "Purchasing",
+              "phone": "+62 812-9541-1581"
+            },
+            {
+              "name": "Pak Agus",
+              "role": "Purchasing Manager",
+              "phone": "+62 821-2276-6767"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.sumberintipangan.com/index.html",
+              "title": "Sumber Inti Pangan — official Tangerang head office and Maps link"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Repeated “Sumber Inti” removed from the source name."
+      ]
+    },
+    {
+      "id": "surabaya-top",
+      "name": "Surabaya Top",
+      "originalName": "Surabaya Top",
+      "category": "customer",
+      "sourceRow": 23,
+      "sourceAddress": "Jl. Sempur No.4, Kadu, Kec. Curug, Kabupaten Tangerang, Banten 15810",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Sempur No.4, Kadu, Kec. Curug, Kabupaten Tangerang, Banten 15810",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surabaya+Top+Jl.+Sempur+No.4%2C+Kadu%2C+Kec.+Curug%2C+Kabupaten+Tangerang%2C+Banten+15810",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Ling-ling",
+              "role": "Purchasing",
+              "phone": "+62 858-8822-1267"
+            },
+            {
+              "name": "Bu Lina",
+              "role": "PPIC Gudang",
+              "phone": "+62 821-1442-6320"
+            },
+            {
+              "name": "Pak Fung An",
+              "role": "R&D",
+              "phone": "+62 812-5001-6677"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.loker.id/profile/pt-surabaya-top",
+              "title": "PT Surabaya Top company profile"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "tokinori-kilau-perkasa",
+      "name": "Tokinori Kilau Perkasa",
+      "originalName": "PT Tokinori Kilau Perkasa",
+      "category": "potential",
+      "sourceRow": 27,
+      "sourceAddress": "Jl. Raya Manis II Pergudangan 3 Multigudang Blok C No. 31\nKadu Kec. Curug Kab. Tangerang - Banten",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Raya Manis II Pergudangan 3 Multigudang Blok C No. 31 Kadu Kec. Curug Kab. Tangerang - Banten",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Tokinori+Kilau+Perkasa+Jl.+Raya+Manis+II+Pergudangan+3+Multigudang+Blok+C+No.+31+Kadu+Kec.+Curug+Kab.+Tangerang+-+Banten",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Ulan",
+              "role": "Purchasing",
+              "phone": "+62 813-1743-2011"
+            },
+            {
+              "name": "Bu Dini",
+              "role": "R&D",
+              "phone": "+62 821-1421-3301"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.marketinsidedata.com/en/company/pt-tokinori-kilau/9e32f5f42acca45df46bf64fce5710ea",
+              "title": "Tokinori Kilau Perkasa company address"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "toko-kue-first-first",
+      "name": "Toko Kue First & First",
+      "originalName": "Toko Kue First & First",
+      "category": "potential",
+      "sourceRow": 38,
+      "sourceAddress": "Jl. Jenderal Sudirman No.7 Blk BR, RT.004/RW.007, Babakan, Kec. Tangerang, Kota Tangerang, Banten 15118",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Jenderal Sudirman No.7 Blk BR, RT.004/RW.007, Babakan, Kec. Tangerang, Kota Tangerang, Banten 15118",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toko+Kue+First+%26+First+Jl.+Jenderal+Sudirman+No.7+Blk+BR%2C+RT.004%2FRW.007%2C+Babakan%2C+Kec.+Tangerang%2C+Kota+Tangerang%2C+Banten+15118",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Brian",
+              "role": "Owner",
+              "phone": "+62 881-0821-83638"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://www.embassychocolate.com/blog/embassy-offline-store",
+              "title": "Embassy Chocolate official distributor address list"
+            },
+            {
+              "url": "https://www.tulipchocolate.com/id/daftar-distributor-0",
+              "title": "Tulip Chocolate official distributor address list"
+            }
+          ]
+        }
+      ],
+      "products": []
+    },
+    {
+      "id": "trio-anugrah-mandiri-sukses",
+      "name": "Trio Anugrah Mandiri Sukses",
+      "originalName": "PT Trio Anugrah Mandiri Sukses",
+      "category": "potential",
+      "sourceRow": 40,
+      "sourceAddress": "Jl. Palem Manis III, RT.002/RW.006, Gandasari, Kec. Jatiuwung, Kota Tangerang, Banten 15137",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Jl. Palem Manis III, RT.002/RW.006, Gandasari, Kec. Jatiuwung, Kota Tangerang, Banten 15137",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=PT+Trio+Anugrah+Mandiri+Sukses+Jl.+Palem+Manis+III%2C+RT.002%2FRW.006%2C+Gandasari%2C+Kec.+Jatiuwung%2C+Kota+Tangerang%2C+Banten+15137",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Pak Anton",
+              "role": "Owner",
+              "phone": "+62 813-3316-0508"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://repositori.buddhidharma.ac.id/1528/1/COVER%20-%20BAB%20III.pdf",
+              "title": "University report on Trio Anugrah Mandiri Sukses"
+            }
+          ]
+        }
+      ],
+      "products": [],
+      "warnings": [
+        "Street listed without a building number."
+      ]
+    },
+    {
+      "id": "unitech-sukses-mulia",
+      "name": "Unitech Sukses Mulia",
+      "originalName": "Unitech Sukses Mulia, PT.",
+      "category": "customer",
+      "sourceRow": 24,
+      "sourceAddress": "Green lake city \nRuko wallsreet blok A no 53 (sebelah Alfamart)",
+      "locations": [
+        {
+          "label": "Location",
+          "address": "Green lake city Ruko wallsreet blok A no 53 (sebelah Alfamart)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Unitech+Sukses+Mulia%2C+PT.+Green+lake+city+Ruko+wallsreet+blok+A+no+53+%28sebelah+Alfamart%29",
+          "mapKind": "search",
+          "mapsUnconfirmed": true,
+          "contacts": [
+            {
+              "name": "Bu Pince",
+              "role": "Purchasing",
+              "phone": "+62 817-6092-721"
+            },
+            {
+              "name": "Bu Diah",
+              "role": "R&D",
+              "phone": "+62 813-1820-1577"
+            }
+          ],
+          "mapsEvidence": [
+            {
+              "url": "https://companieshouse.id/unitech-sukses-mulia",
+              "title": "PT Unitech Sukses Mulia registry listing"
+            }
+          ]
+        }
+      ],
+      "products": []
+    }
+  ]
+}
